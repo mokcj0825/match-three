@@ -40,3 +40,136 @@
 .read-the-docs {
   color: #888;
 }
+
+/* Board Styles */
+.board {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.board-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 500px;
+}
+
+.board-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.reset-button {
+  background-color: #646cff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.reset-button:hover {
+  background-color: #535bf2;
+}
+
+.board-grid {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 2px;
+  background-color: #333;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.board-row {
+  display: contents;
+}
+
+
+
+.board-slot {
+  width: 40px;
+  height: 40px;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.board-slot:hover {
+  background-color: #e0e0e0;
+}
+
+.board-slot.non-interactable {
+  background-color: #333;
+  cursor: not-allowed;
+  opacity: 0.3;
+}
+
+.board-slot.non-interactable:hover {
+  background-color: #333;
+  transform: none;
+}
+
+/* Slot Styles */
+.slot {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+  transition: all 0.2s ease;
+}
+
+.slot.empty {
+  background-color: #f0f0f0;
+}
+
+.slot.filled {
+  background-color: white;
+}
+
+/* Candy Styles */
+.candy {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: white;
+  font-size: 12px;
+}
+
+.candy-red {
+  background-color: #ff4444;
+}
+
+.candy-blue {
+  background-color: #4444ff;
+}
+
+.candy-green {
+  background-color: #44ff44;
+  color: #333;
+}
+
+.candy-yellow {
+  background-color: #ffff44;
+  color: #333;
+}
+
+.candy-white {
+  background-color: #ffffff;
+  color: #333;
+  border: 2px solid #ccc;
+}

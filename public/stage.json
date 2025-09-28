@@ -1,0 +1,14 @@
+{
+    "stage": [
+      ["slots", "slots", null, null, "slots", "slots", null, null, "slots", "slots"],
+      ["slots", "slots", null, null, "slots", "slots", null, null, "slots", "slots"],
+      [null, null, null, null, null, null, null, null, null, null],
+      [null, null, null, null, null, null, null, null, null, null],
+      ["slots", "slots", null, "slots", "slots", "slots", "slots", "slots", "slots", "slots"],
+      ["slots", "slots", null, "slots", "slots", "slots", "slots", "slots", "slots", "slots"],
+      [null, null, null, null, null, null, null, null, null, null],
+      [null, null, null, null, null, null, null, null, null, null],
+      ["slots", "slots", null, null, "slots", "slots", null, null, "slots", "slots"],
+      ["slots", "slots", null, null, "slots", "slots", null, null, "slots", "slots"]
+    ]
+  }
